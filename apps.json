@@ -1,0 +1,9 @@
+[
+  {
+    "name": "Example App",
+    "icon": "icons/example.png",
+    "file": "apps/example.html",
+    "preinstalled": true,
+    "category": "productivity"
+  }
+]

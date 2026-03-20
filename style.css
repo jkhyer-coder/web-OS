@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  background: #1e1e1e;
+  font-family: sans-serif;
+  color: white;
+}
+
+#desktop {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 100px);
+  gap: 20px;
+  padding: 20px;
+}
+
+.app {
+  text-align: center;
+  cursor: pointer;
+}
+
+.app img {
+  width: 64px;
+  height: 64px;
+}
